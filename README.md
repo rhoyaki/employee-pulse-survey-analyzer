@@ -2,7 +2,7 @@
 
 **A privacy-first People Analytics dashboard that turns raw employee pulse surveys into actionable, 1-page Manager Action Briefs.**
 
-**Live Interactive Demo:** `[]`
+**Live Interactive Demo:** `[https://employee-pulse-survey-analyzer-pxvc3457yfcd7bmccwr4jm.streamlit.app/]`
 
 ---
 
